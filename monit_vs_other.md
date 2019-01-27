@@ -19,7 +19,9 @@ supervise 是 daemontools 的一个工具
 
 ## 2 supervisord
 
-supervisord 是 python 写的进程监控工具（http://supervisord.org/），网上也有很详细的中文教程，提供 2 个工具 supervisord 和 supervisorctl supervisord 用来启动 supervisord, supervisorctl start/stop/restart/status [process_name] 对进程进行控制和状态查看，提供一个 http server，能够在浏览器查看和操作进程启停。同时提供 xmlrpc 功能，可以自己编写 CLI 程序远程 call supervisord 的接口
+supervisord 是 python 写的进程监控工具（http://supervisord.org/）
+
+网上也有很详细的中文教程，提供 2 个工具 supervisord 和 supervisorctl supervisord 用来启动 supervisord, supervisorctl start/stop/restart/status [process_name] 对进程进行控制和状态查看，提供一个 http server，能够在浏览器查看和操作进程启停。同时提供 xmlrpc 功能，可以自己编写 CLI 程序远程 call supervisord 的接口
 
 百度对这个做了二次开发，扩展了不少东西，比如监控检测的规则，报警的接口化，对外的探测通知 socket 接口，别的进程也可以通过标准，拿到服务器进程的一些情况。
 
