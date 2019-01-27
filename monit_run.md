@@ -1,4 +1,12 @@
 ## Monit 基本工作机制
+<!-- vim-markdown-toc GFM -->
+
+* [1 Monit 基本流程](#1-monit-基本流程)
+* [2 Monit 轮询机制](#2-monit-轮询机制)
+* [3 Monit alert 机制：](#3-monit-alert-机制)
+* [4 Monit 通信机制：](#4-monit-通信机制)
+
+<!-- vim-markdown-toc -->
 
 ## 1 Monit 基本流程
 
