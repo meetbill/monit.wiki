@@ -3,6 +3,7 @@
 <!-- vim-markdown-toc GFM -->
 
 * [1 supervise](#1-supervise)
+    * [1.1 使用](#11-使用)
 * [2 supervisord](#2-supervisord)
 * [3 monit](#3-monit)
 * [4 god](#4-god)
@@ -16,6 +17,20 @@ supervise 是 daemontools 的一个工具
 
 > * 优点： supervise 可以启动 daemon 程序，对于非 daemon 需要采用 nohup 的方式启动。
 > * 缺点：每个进程都要配置自己的 supervise，无法做到统一管理。
+
+### 1.1 使用
+
+[厂内 supervise](https://github.com/lipeng-wei/supervise)
+
+```
+CMD="python app.py"
+STDOUT="__stdout"
+mkdir -p ./status/some-app
+./supervise -p ./status/some-app -f "$CMD" 1>>$STDOUT 2>&1
+```
+PS:./status/some-app 中会记录 supervise 状态以及日志
+
+这个可以和 [run.sh](https://github.com/meetbill/linux_tools/tree/master/14_daemon) 很好的配合使用
 
 ## 2 supervisord
 
@@ -87,3 +102,4 @@ god 的功能和 supervisord、monit 比较类似。 God 是由 ruby 编写的�
 
 > * Ruby 1.9.3
 > * bundle
+
