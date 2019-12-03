@@ -32,6 +32,15 @@ PS:./status/some-app 中会记录 supervise 状态以及日志
 
 这个可以和 [run.sh](https://github.com/meetbill/linux_tools/tree/master/14_daemon) 很好的配合使用
 
+> 与 run.sh 对接时注意点
+```
+需要直接修改 "$MAIN_FILE  1>>$STDOUT 2>&1 &" 
+为
+"./supervise -p ./status/some-app -f "$CMD" 1>>$STDOUT 2>&1"
+
+而不是修改 $MAIN_FILE 变量
+```
+
 ## 2 supervisord
 
 supervisord 是 python 写的进程监控工具（http://supervisord.org/）
