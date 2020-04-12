@@ -20,7 +20,7 @@ supervise 是 daemontools 的一个工具
 
 ### 1.1 使用
 
-[厂内 supervise](https://github.com/lipeng-wei/supervise)
+[厂内 supervise](https://github.com/meetbill/supervise)
 
 ```
 CMD="python app.py"
